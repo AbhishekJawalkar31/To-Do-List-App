@@ -2,27 +2,57 @@ const inputText = document.querySelector(".input");
 const button = document.querySelector(".add-button");
 const tasks = document.querySelector(".added-tasks");
 
+let editingSpan = null;
+
 button.addEventListener("click", (e) => {
     e.preventDefault();
 
-    const checkbox = document.createElement("input");
-    checkbox.type = "checkbox";
+    if(editingSpan !== null) {
+        editingSpan.textContent = inputText.value;
+        editingSpan = null;
+        inputText.value = "";
+        button.textContent = "Add";
+        return;
+    }
 
-    const span = document.createElement("span");
-    span.textContent = inputText.value;
 
-    tasks.appendChild(checkbox);
-    tasks.appendChild(span);
-    tasks.appendChild(document.createElement("br"));
 
-    checkbox.addEventListener("change", (e) => {
-        if(checkbox.checked) {                         // (e.target.checked) can also be used
-            span.style.textDecoration = "line-through";
-        }
-        else {
-            span.style.textDecoration = "none";
-        }
-    });
+    if(inputText.value !== "") {
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
 
-    inputText.value = "";
+        const span = document.createElement("span");
+        span.textContent = inputText.value;
+
+        const editButton = document.createElement("button");
+        editButton.textContent = "Edit";
+
+        tasks.appendChild(checkbox);
+        tasks.appendChild(span);
+        tasks.appendChild(editButton);
+        tasks.appendChild(document.createElement("br"));
+
+        inputText.value = "";
+
+
+
+        checkbox.addEventListener("change", (e) => {
+            if(checkbox.checked) {                         // (e.target.checked) can also be used
+                span.style.textDecoration = "line-through";
+            }
+            else {
+                span.style.textDecoration = "none";
+            }
+        });
+
+
+
+        editButton.addEventListener("click", (e) => {
+            e.preventDefault();
+
+            button.textContent = "Save";
+            editingSpan = span;
+            inputText.value = span.textContent;
+        });
+    }
 });
