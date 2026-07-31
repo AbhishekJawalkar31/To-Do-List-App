@@ -35,18 +35,19 @@ A simple, clean To-Do List application built with vanilla HTML, CSS, and JavaScr
 
 ## Features
 
-- ✅ Add new tasks via an input field
-- ☑️ Mark tasks as complete (with strikethrough styling)
-- ✏️ Edit existing tasks
-- ❌ Delete tasks
-- 🎨 Clean, modern UI with a gradient background
+- Add new tasks via an input field
+- Mark tasks as complete (with strikethrough styling)
+- Edit existing tasks
+- Delete tasks
+- Clean, modern UI with a gradient background
 
 ## Demo
 
-![To-Do List App Screenshot]("C:\Users\jawal\OneDrive\Pictures\Screenshots\Screenshot 2026-07-31 150418.png")
-![alt text](<Screenshot 2026-07-31 150418.png>)
+[To-Do List App Screenshot]
 
-*(Add a screenshot of your app here)*
+
+[alt text](<Screenshot 2026-07-31 150418.png>)
+
 
 ## Tech Stack
 
@@ -95,19 +96,15 @@ You just need a web browser — no build tools or dependencies required.
 
 ## Future Improvements
 
-- [ ] Persist tasks using `localStorage`
-- [ ] Add due dates / priority levels
-- [ ] Add drag-and-drop task reordering
-- [ ] Add a "clear completed" button
-- [ ] Improve mobile responsiveness
+- Persist tasks using `localStorage`
+- Add due dates / priority levels
+- Add drag-and-drop task reordering
+- Add a "clear completed" button
+- Improve mobile responsiveness
 
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
-
-## Author
-
-**Abhishek**
 
 ## Getting Started
 
