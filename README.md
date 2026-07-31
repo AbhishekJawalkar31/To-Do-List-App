@@ -43,10 +43,7 @@ A simple, clean To-Do List application built with vanilla HTML, CSS, and JavaScr
 
 ## Demo
 
-[To-Do List App Screenshot]
-
-
-[alt text](<Screenshot 2026-07-31 150418.png>)
+![To-Do List App Screenshot](<todo-app.png>)
 
 
 ## Tech Stack
