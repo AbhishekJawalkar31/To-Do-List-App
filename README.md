@@ -43,7 +43,7 @@ A simple, clean To-Do List application built with vanilla HTML, CSS, and JavaScr
 
 ## Demo
 
-![To-Do List App Screenshot](Screenshot 2026-07-31 150418.png)
+![To-Do List App Screenshot]("C:\Users\jawal\OneDrive\Pictures\Screenshots\Screenshot 2026-07-31 150418.png")
 
 *(Add a screenshot of your app here)*
 
