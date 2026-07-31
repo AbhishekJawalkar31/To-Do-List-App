@@ -26,11 +26,24 @@ button.addEventListener("click", (e) => {
 
         const editButton = document.createElement("button");
         editButton.textContent = "Edit";
+        editButton.classList.add("edit-btn");
 
-        tasks.appendChild(checkbox);
-        tasks.appendChild(span);
-        tasks.appendChild(editButton);
-        tasks.appendChild(document.createElement("br"));
+        const deleteButton = document.createElement("button");
+        deleteButton.textContent = "x";
+        deleteButton.style.backgroundColor = "white";
+
+        const br = document.createElement("br");
+
+        const taskItem = document.createElement("div");
+        taskItem.classList.add("task-item");
+
+        taskItem.appendChild(checkbox);
+        taskItem.appendChild(span);
+        taskItem.appendChild(editButton);
+        taskItem.appendChild(deleteButton);
+        taskItem.appendChild(br);
+
+        tasks.appendChild(taskItem);
 
         inputText.value = "";
 
@@ -54,5 +67,12 @@ button.addEventListener("click", (e) => {
             editingSpan = span;
             inputText.value = span.textContent;
         });
+
+
+
+        deleteButton.addEventListener("click", (e) => {
+            e.preventDefault();
+            taskItem.remove();
+        })        
     }
 });
